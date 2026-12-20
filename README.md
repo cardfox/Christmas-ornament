@@ -1,11 +1,11 @@
 # Christmas-ornament
 christmas ornament with maybe lights following the guide from Advent day 6
 
-! [3d render](https://github.com/cardfox/Christmas-ornament/blob/main/%7B013D3394-6673-4F3E-B417-BC360F8BC6A4%7D.png)
+! [3d render] (https://github.com/cardfox/Christmas-ornament/blob/main/%7B013D3394-6673-4F3E-B417-BC360F8BC6A4%7D.png)
 
-! [schematic](https://github.com/cardfox/Christmas-ornament/blob/main/%7B7835BD5A-43DC-495E-ADAC-73417B37BBD3%7D.png)
+! [schematic] (https://github.com/cardfox/Christmas-ornament/blob/main/%7B7835BD5A-43DC-495E-ADAC-73417B37BBD3%7D.png)
 
-! [pcb layout](https://github.com/cardfox/Christmas-ornament/blob/main/%7B95A5C6A6-7AB7-4503-ACFF-A78F18026EB1%7D.png)
+! [pcb layout] (https://github.com/cardfox/Christmas-ornament/blob/main/%7B95A5C6A6-7AB7-4503-ACFF-A78F18026EB1%7D.png)
 
 ## bill of materials
 total: $2.00 (from jlcpcb)
